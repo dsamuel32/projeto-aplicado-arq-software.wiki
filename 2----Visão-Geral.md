@@ -1,6 +1,6 @@
 Nesta seção será apresentado os módulos dos sistema e os padrões para construção da arquitetura e como cada módulo será organizado.
 
-### 2.1 - Módulos
+### 2.1 Módulos
 
 * Cadastro Aluno/Professor: responsável por manter os cadastros dos usuários (alunos/professores).
 * Notificação: responsável por enviar notificações aos usuários. Ex: Quando um aluno agendar uma aula.
@@ -8,15 +8,15 @@ Nesta seção será apresentado os módulos dos sistema e os padrões para const
 * Agendamento: responsável por disponibilizar recursos referente a aulas (cadastro/agendamento) além de se integrar com API do Zoom e disponibilizar aos usuários acesso a sala de aula virtual criada.
 * Relatório: responsável por disponibilizar relatórios aos usuários.
 
-### 2.2 - Padrões Utilizados
+### 2.2 Padrões Utilizados
 
 A arquitetura escolhida permite ao sistema uma maior modularizarão, facilitando a manutenção do software e a integração com futuros módulos previstos. Para atender esses requisitos foi utilizado os padrões de micro serviços e MVC (Model, View, Controller), DAO (Data Access Object) e API Gateway. 
 
-### 2.2.1 - Micro Serviços  
+### 2.2.1 Micro Serviços  
 
 Estilo arquitetural que divide um projeto de grande porte em pequenos módulo onde cada um é responsável por partes do negocio da empresa, possuem seu ambiente de execução e de deploy isolados se integrando na maioria das vezes através de mecanismos leves com por exemplo de APIs com recursos HTTP (Rest). 
 
-### 2.2.2 - MVC (Model, View, Controller)/DAO (Data Access Object)
+### 2.2.2 MVC (Model, View, Controller)/DAO (Data Access Object)
 
 Para a construção de cada módulo (micro serviço) será utilizado os padrões MVC e DAO. Segue abaixo uma breve explicação sobre esses padrões.
 
@@ -30,7 +30,7 @@ Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre 
 
 ![Visão MVC](https://github.com/dsamuel32/projeto-aplicado-arq-software/blob/master/documentos/mvc.png)
 
-### 2.2.3 - Service Registry - Eureka 
+### 2.2.3 Service Registry - Eureka 
 
 É uma forma de registrar todos os serviços disponíveis dentro da instituição e permitir que qualquer um consiga utiliza-los sem o conhecimento onde recurso se encontra. 
 
