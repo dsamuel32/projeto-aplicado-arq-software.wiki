@@ -24,7 +24,7 @@ Na imagem abaixo pode ser vista a estrutura de comunicação estabelecida entre 
 
 ![Visão MVC](https://github.com/dsamuel32/projeto-aplicado-arq-software/blob/master/documentos/mvc.png)
 
-### 2.2 Service Registry - Eureka 
+### 2.1.3 Service Registry - Eureka 
 
 É uma forma de registrar todos os serviços disponíveis dentro da instituição e permitir que qualquer um consiga utiliza-los sem o conhecimento onde recurso se encontra. 
 
@@ -34,7 +34,7 @@ A imagem abaixo demostra como os serviços vão ser registrados no módulo de se
 
 ![Diagrama de Registro no Discovery Service](https://github.com/dsamuel32/projeto-aplicado-arq-software/blob/master/documentos/visao_geral_registro_eureka.png)
 
-### 2.3 API Gateway - Zull
+### 2.1.4 API Gateway - Zull
 
 É um padrão que define um único ponto de entrada para um conjunto de micro serviços. 
 
