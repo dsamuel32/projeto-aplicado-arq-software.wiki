@@ -1,12 +1,10 @@
-### 7 - Implantação
-
 A aplicação foi projeta para ser executado de forma distribuída e possibilitar que seja altamente escalável. Para isso cada módulo vai ser executado em um container Docker e executado no ambiente de cloud computer.
 
-### 7.1 - Diagrama de Deploy
+### 7.1 Diagrama de Deploy
 
 ![Diagrama Deploy](https://github.com/dsamuel32/projeto-aplicado-arq-software/blob/master/documentos/deploy.png)
 
-### 7.2 - Build
+### 7.2 Build
 
 - Requisitos
     - JDK 8
