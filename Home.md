@@ -1,22 +1,17 @@
 1. Introdução
 1. Visão Geral
-    1. Registro serviços Eureka
-    2.2. Chamadas Serviços
-
-
-
-Modelar arquitetura dos serviços
-Modelar Infra
-
-Apresentar a descrição aplicada de padroes utlizados
-Apresentar poc de cenarios relevantes
-
-Apresentar as definições de processamento distribuido ou paralelo
-Apresentar poc para validação da arquitetura
-
-Requisitos não funcionais
-Poc validação requisitos não funcionais
-
-Modelar apis
-Definir linguagens
-Poc da solução
+   1. Registro serviços Eureka
+   1. Chamadas Serviços
+   1. Padrões Utilizado
+       1. Micro Serviços
+       1. MVC
+1. Requisitos não-funcionais
+1. Mecanismos arquiteturais
+1. Fundamentação
+    1. Definição APIs
+    1. Frameworks/Tecnologia
+    1. APIs Externas
+1. Componentes
+1. Implantação    
+    1. Diagrama de Deploy       
+    1. Build
