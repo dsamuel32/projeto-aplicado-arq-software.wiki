@@ -1,5 +1,3 @@
-### 4 - Mecanismos arquiteturais
-
 MECANISMO DE ANÁLISE | MECANISMO DE DESIGN                                                                          | MECANISMO DE IMPLEMENTAÇÃO
 :-------------------:|:--------------------------------------------------------------------------------------------:|:--------------------------:
 Persistência         |Banco de dados NOSQL                                                                          | MongoDB
