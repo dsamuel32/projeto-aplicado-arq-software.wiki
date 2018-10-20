@@ -1,5 +1,3 @@
-### 2 - Visão Geral
-
 Nesta seção será apresentado os módulos dos sistema e os padrões para construção da arquitetura e como cada módulo será organizado.
 
 ### 2.1 - Módulos
